@@ -20,4 +20,4 @@ The post Trusted agents need trusted...
 - [Microsoft Foundry Blog](https://devblogs.microsoft.com/foundry/feed/)
 - [Azure Blog](https://azure.microsoft.com/en-us/blog/feed/)
 
-*Generated automatically on 2026-12-12T01:18:41.035157+00:00 by the daily GitHub Actions workflow.*
+*Generated automatically on 2026-12-12T23:52:10.572865+00:00 by the daily GitHub Actions workflow.*
