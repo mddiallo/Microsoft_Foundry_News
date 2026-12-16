@@ -38,4 +38,4 @@ The post Plugin for Microsoft Foundry...
 - [Microsoft Foundry Blog](https://devblogs.microsoft.com/foundry/feed/)
 - [Azure Blog](https://azure.microsoft.com/en-us/blog/feed/)
 
-*Generated automatically on 2026-12-16T03:34:46.732608+00:00 by the daily GitHub Actions workflow.*
+*Generated automatically on 2026-12-16T18:45:41.220664+00:00 by the daily GitHub Actions workflow.*
